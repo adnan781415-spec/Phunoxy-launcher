@@ -6,6 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -q PhunoxyLauncher.zip
+      - run: printf 'android.useAndroidX=true\norg.gradle.jvmargs=-Xmx3g\n' > Phunoxy/gradle.properties
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
